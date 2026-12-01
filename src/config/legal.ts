@@ -1,6 +1,7 @@
 /**
  * Business and policy details used across the legal pages.
- * Confirmed 2026-11-17: ABN and entity (sole trader). Still placeholders: delivery times, return window.
+ * Confirmed 2026-11-17: ABN and entity (sole trader).
+ * Confirmed 2026-12-01: 30-day returns on unopened items; delivery times counted from the order date.
  */
 export const legal = {
   brand: "Eden Flame",
@@ -11,9 +12,11 @@ export const legal = {
   state: "Western Australia",
   email: "hello@edenflame.com.au",
   statementName: "EF Studio",
-  returnDays: 100,
-  dispatch: "within one business day",
-  standardDelivery: "2 to 6 business days",
-  expressDelivery: "1 to 3 business days",
-  updated: "14 November 2026",
+  returnDays: 30,
+  dispatch: "within one to two business days",
+  standardDelivery: "3 to 7 business days",
+  expressDelivery: "2 to 4 business days",
+  /** Pieces sent straight from a maker overseas. */
+  overseasDelivery: "7 to 14 business days",
+  updated: "1 December 2026",
 };

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PolicyPage, Strong, Ul } from "@/components/legal/PolicyPage";
 import { legal } from "@/config/legal";
-import { FREE_SHIPPING_THRESHOLD, STANDARD_SHIPPING } from "@/lib/pricing";
+import { aud, EXPRESS_SHIPPING, FREE_EXPRESS_THRESHOLD, FREE_SHIPPING_THRESHOLD, STANDARD_SHIPPING } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: "Discreet Shipping",
@@ -16,7 +16,7 @@ export default function Page() {
     <PolicyPage
       eyebrow="Discreet shipping"
       title={<>Delivered <em className="text-gold">unmarked</em></>}
-      intro={<p>Every order leaves us in a plain, sturdy box with no logo and no product names. It arrives quickly, tracked all the way to your door.</p>}
+      intro={<p>Every order leaves us in a plain, sturdy box with no logo and no product names. It is tracked all the way to your door.</p>}
       sections={[
         {
           id: "rates",
@@ -29,12 +29,13 @@ export default function Page() {
                     <tr><th className="px-5 py-4 font-normal">Service</th><th className="px-5 py-4 font-normal">Delivery</th><th className="px-5 py-4 font-normal">Cost</th></tr>
                   </thead>
                   <tbody className="divide-y divide-ivory/[0.06]">
-                    <tr><td className="px-5 py-4 text-ivory">Standard, tracked</td><td className="px-5 py-4">{legal.standardDelivery}</td><td className="px-5 py-4">${STANDARD_SHIPPING}, or complimentary over ${FREE_SHIPPING_THRESHOLD}</td></tr>
-                    <tr><td className="px-5 py-4 text-ivory">Express, tracked</td><td className="px-5 py-4">{legal.expressDelivery}</td><td className="px-5 py-4">Shown at checkout</td></tr>
+                    <tr><td className="px-5 py-4 text-ivory">Standard, tracked</td><td className="px-5 py-4">{legal.standardDelivery}</td><td className="px-5 py-4">{aud(STANDARD_SHIPPING)}, or complimentary over {aud(FREE_SHIPPING_THRESHOLD)}</td></tr>
+                    <tr><td className="px-5 py-4 text-ivory">Express, tracked</td><td className="px-5 py-4">{legal.expressDelivery}</td><td className="px-5 py-4">{aud(EXPRESS_SHIPPING)}, or complimentary over {aud(FREE_EXPRESS_THRESHOLD)}</td></tr>
                   </tbody>
                 </table>
               </div>
-              <p>We dispatch orders {legal.dispatch}. Delivery times are estimates from dispatch and can be longer for remote areas.</p>
+              <p>We dispatch orders {legal.dispatch}. Delivery times are counted from the day you order and can be longer for regional and remote areas.</p>
+              <p>A few pieces are sent directly from their makers overseas and take {legal.overseasDelivery}. If your order includes one, we will email to let you know.</p>
             </>
           ),
         },

@@ -6,7 +6,7 @@ export const trustPoints = [
   { icon: Package, title: "Discreet delivery", body: "Plain box, neutral sender" },
   { icon: ShieldCheck, title: "Private billing", body: "Shown only as “EF Studio”" },
   { icon: Leaf, title: "Body-safe materials", body: "Medical-grade, non-porous" },
-  { icon: RotateCcw, title: "100-day promise", body: "Returns and hygienic exchange" },
+  { icon: RotateCcw, title: "30-day returns", body: "On unopened, sealed pieces" },
   { icon: Lock, title: "Secure checkout", body: "Encrypted payment by Stripe" },
 ];
 

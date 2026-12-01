@@ -13,7 +13,11 @@ import { lineKey, useBag } from "@/lib/bag";
 import { luxeEase } from "@/lib/motion";
 import { FREE_SHIPPING_THRESHOLD } from "@/lib/pricing";
 
-const usd = (amount: number) => formatPrice({ amount, currencyCode: "USD" });
+// Whole dollars read "$189"; amounts with cents (e.g. $9.95 shipping) keep them.
+const usd = (amount: number) =>
+  Number.isInteger(amount)
+    ? formatPrice({ amount, currencyCode: "USD" })
+    : new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", currencyDisplay: "narrowSymbol", minimumFractionDigits: 2 }).format(amount);
 
 export function BagView({ products }: { products: Product[] }) {
   const { setQuantity, remove, count, ready, error } = useBag();

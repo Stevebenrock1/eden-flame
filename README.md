@@ -60,7 +60,7 @@ src/
 └── lib/
     ├── cn.ts                   ✅ class name merging
     ├── motion.ts               ✅ shared easing and animation variants
-    ├── pricing.ts              ✅ shipping threshold and rate (placeholders)
+    ├── pricing.ts              ✅ shipping rates and thresholds (agreed 2026-12-01)
     ├── bag.tsx                 ✅ bag state (server bag via the API, browser storage in design mode)
     └── commerce/               ✅ data layer: Eden Flame API (api.ts), sample catalog fallback
 ```
@@ -83,7 +83,7 @@ the Storefront API (`src/lib/commerce/shopify.ts`).
    then Products > Import.
 5. **Set Vercel environment variables** `SHOPIFY_STORE_DOMAIN` (e.g. `eden-flame.myshopify.com`)
    and `SHOPIFY_STOREFRONT_TOKEN`, and redeploy.
-6. **Shipping rates** in Shopify should match `src/lib/pricing.ts` ($12, free over $100), which
+6. **Shipping rates** in Shopify should match `src/lib/pricing.ts` ($9.95 standard, free over $100; $14.95 express, free over $250), which
    the bag and checkout summary show as the estimate.
 
 How Shopify data maps onto the site, so supplier-imported products show up without extra work:
