@@ -12,7 +12,7 @@ export const siteConfig = {
   announcements: [
     "Discreet by design: plain box, private billing",
     "Complimentary discreet shipping over $100",
-    "100-day satisfaction promise",
+    "30-day returns on unopened pieces",
   ],
   /** Hero film. Swap these files for real brand footage when it is shot. */
   heroMedia: {

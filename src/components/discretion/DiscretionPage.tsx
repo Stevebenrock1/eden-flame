@@ -23,7 +23,7 @@ const faqs = [
   { q: "Is there a receipt inside the box?", a: "Only if you want one. By default we email your receipt and leave the box free of paperwork." },
   { q: "Can someone see my order in my inbox?", a: "Our emails use neutral subject lines such as “Your EF Studio order has shipped” and contain no product photos in the preview." },
   { q: "Do you share or sell my information?", a: "Never. We use your details only to fulfil your order. You can ask us to delete your data at any time." },
-  { q: "Can I return something discreetly?", a: "Yes. Returns use the same plain packaging and a pre-paid neutral label. Unopened items can be returned within 100 days." },
+  { q: "Can I return something discreetly?", a: "Yes. Returns use the same plain packaging and a pre-paid neutral label. Unopened items can be returned within 30 days." },
 ];
 
 export function DiscretionPage() {

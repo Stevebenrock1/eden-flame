@@ -24,8 +24,8 @@ interface Props {
 const promises = [
   { icon: Package, title: "Discreet packaging", body: "Shipped in a plain, unbranded outer box with a neutral return address. Nothing on the outside hints at what's inside." },
   { icon: ShieldCheck, title: "Private billing", body: "Your bank statement shows only “EF Studio.” We never share or sell your details." },
-  { icon: Truck, title: "Australia-wide shipping", body: "Complimentary tracked shipping over $100. Most orders arrive in 2 to 6 business days." },
-  { icon: RotateCcw, title: "100-day promise", body: "If it isn't right, return it unopened within 100 days, or contact us about our hygiene-safe exchange." },
+  { icon: Truck, title: "Australia-wide shipping", body: "$9.95 tracked, complimentary over $100. Most orders arrive in 3 to 7 business days." },
+  { icon: RotateCcw, title: "30-day returns", body: "Return it unopened and sealed within 30 days. Faulty pieces are always covered." },
 ];
 
 export function ProductDetail({ product, specs, related }: Props) {

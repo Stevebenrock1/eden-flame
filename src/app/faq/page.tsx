@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { AccordionItem } from "@/components/ui/Accordion";
 import { ButtonLink } from "@/components/ui/Button";
 import { legal } from "@/config/legal";
-import { FREE_SHIPPING_THRESHOLD } from "@/lib/pricing";
+import { aud, FREE_SHIPPING_THRESHOLD, STANDARD_SHIPPING } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: "Questions, Answered",
@@ -25,8 +25,8 @@ const groups: { title: string; items: { q: string; a: ReactNode }[] }[] = [
   {
     title: "Delivery",
     items: [
-      { q: "How much is delivery?", a: <>Standard tracked delivery is complimentary on orders over ${FREE_SHIPPING_THRESHOLD}. Full rates are on our <Link href="/shipping" className={a}>Shipping</Link> page.</> },
-      { q: "How quickly will it arrive?", a: `We dispatch ${legal.dispatch}. Standard delivery takes ${legal.standardDelivery}, and express ${legal.expressDelivery}.` },
+      { q: "How much is delivery?", a: <>Standard tracked delivery is {aud(STANDARD_SHIPPING)}, and complimentary on orders over {aud(FREE_SHIPPING_THRESHOLD)}. Full rates are on our <Link href="/shipping" className={a}>Shipping</Link> page.</> },
+      { q: "How quickly will it arrive?", a: `We dispatch ${legal.dispatch}. Standard delivery takes ${legal.standardDelivery} from the day you order, and express ${legal.expressDelivery}. Pieces sent from overseas makers take ${legal.overseasDelivery}.` },
       { q: "Can I send it to a parcel locker or PO Box?", a: "Yes, for standard delivery. It is a popular choice for complete privacy." },
     ],
   },
